@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Go Chess — Daily Chess Puzzles, Brilliant Moves &amp; Tactical Highlights</title>
+  <meta name="description" content="Go Chess brings daily chess puzzles, brilliant sacrifice breakdowns, and high-energy tactical highlights to chess lovers worldwide." />
+  <style>
+    :root {
+      --bg: #0f1419;
+      --card: #182028;
+      --border: #27323f;
+      --text: #eef2f6;
+      --muted: #9aa7b4;
+      --accent: #38bdf8;
+      --accent2: #22c55e;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: radial-gradient(circle at top, #17222e 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .container { max-width: 860px; margin: 0 auto; padding: 3rem 1.5rem; flex: 1; }
+    header { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; margin-bottom: 3rem; }
+    .brand { display: flex; align-items: center; gap: 0.75rem; font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; }
+    .badge { background: rgba(56, 189, 248, 0.14); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.35); padding: 0.2rem 0.65rem; border-radius: 999px; font-size: 0.78rem; font-weight: 600; }
+    nav a { color: var(--muted); text-decoration: none; margin-left: 1.25rem; font-size: 0.95rem; }
+    nav a:hover { color: var(--text); }
+    .hero { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 2.25rem; margin-bottom: 2rem; }
+    .hero h1 { font-size: 2.2rem; line-height: 1.2; margin-bottom: 0.9rem; }
+    .hero p { color: var(--muted); font-size: 1.05rem; margin-bottom: 1.5rem; }
+    .actions { display: flex; gap: 0.85rem; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 0.7rem 1.25rem; border-radius: 10px;
+      text-decoration: none; font-weight: 600; font-size: 0.95rem;
+      border: 1px solid var(--border); color: var(--text); background: #202a35;
+    }
+    .btn.primary { background: var(--accent); color: #07131c; border-color: transparent; }
+    .btn:hover { opacity: 0.92; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 1.4rem; }
+    .card h2 { font-size: 1.1rem; margin-bottom: 0.45rem; color: var(--text); }
+    .card p { font-size: 0.93rem; color: var(--muted); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 1.5rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--accent); text-decoration: none; margin: 0 0.6rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">♟️ Go Chess <span class="badge">Official</span></div>
+      <nav>
+        <a href="./">Home</a>
+        <a href="./privacy">Privacy Policy</a>
+        <a href="./terms">Terms of Service</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Daily Chess Puzzles, Brilliant Moves &amp; Tactical Highlights</h1>
+      <p>
+        Go Chess curates engine-verified chess puzzles, grandmaster sacrifices, and fast-paced tactical breakdowns
+        published daily for the global chess community on YouTube Shorts and Facebook Reels.
+      </p>
+      <div class="actions">
+        <a class="btn primary" href="https://www.youtube.com/channel/UCKTelzX4aphT-UqBQpahXLw" target="_blank" rel="noopener">YouTube Channel</a>
+        <a class="btn" href="https://www.facebook.com/1311649235368051" target="_blank" rel="noopener">Facebook Page</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2>🧩 Interactive Puzzles</h2>
+        <p>Morning tactical challenges verified with Stockfish so every forced win and refutation is 100% accurate.</p>
+      </div>
+      <div class="card">
+        <h2>✨ Brilliant Move Analysis</h2>
+        <p>Step-by-step explanations of sacrifices, back-rank traps, and counterattacking ideas.</p>
+      </div>
+      <div class="card">
+        <h2>⚡ Tactical Highlights</h2>
+        <p>Short-form vertical chess clips crafted for quick calculation practice and entertainment.</p>
+      </div>
+    </section>
+  </div>
+
+  <footer>
+    <span>© 2026 Go Chess</span> ·
+    <a href="./privacy">Privacy Policy</a> ·
+    <a href="./terms">Terms of Service</a>
+  </footer>
+</body>
+</html>
